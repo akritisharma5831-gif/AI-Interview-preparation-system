@@ -1,0 +1,14 @@
+{ 
+  "Arrays":[
+    "Find duplicate element in array",
+    "Maximun subarraysum"
+  ],
+  "Linkdlist List":[
+    "Reverse Linked List",
+    "Detect cycle in linked list"
+  ],
+  "Stack":[
+    "Valid parenthesis",
+    "Implement stack using queue"
+  ]
+}
